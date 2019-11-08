@@ -1,3 +1,3 @@
 Welcome to the party wiki!
 
-[Food ideas](foodideas)
+[Food ideas](Food-ideas)
