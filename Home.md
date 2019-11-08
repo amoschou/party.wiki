@@ -1,3 +1,3 @@
 Welcome to the party wiki!
 
-[aaa](Food-ideas)
+[Food ideas](Food-ideas)
