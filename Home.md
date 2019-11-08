@@ -2,14 +2,14 @@
 
 ## Catering
 
-[Food](Food)
-[Drinks](Drinks)
+* [Food](Food)
+* [Drinks](Drinks)
 
 ## Furniture
 
-[Seating](Seating)
-[Tables](Tables)
+* [Seating](Seating)
+* [Tables](Tables)
 
 ## Decoration
 
-[Decoration](Decoration)
+* [Decoration](Decoration)
