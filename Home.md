@@ -1,3 +1,15 @@
-Welcome to the party wiki!
+# Ideas for the party
 
-[Food ideas](Food)
+## Catering
+
+[Food](Food)
+[Drinks](Drinks)
+
+## Furniture
+
+[Seating](Seating)
+[Tables](Tables)
+
+## Decoration
+
+[Decoration](Decoration)
