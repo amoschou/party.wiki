@@ -10,4 +10,4 @@
 
 ## Objects
 
-* Ikea plush toys
+* Plush toys
