@@ -2,19 +2,22 @@
 
 ## Spirits
 
-### Gin
-
-### Other spirits
+* Gin
+* Pimm’s
+* Others
 
 ## Wine
 
-### Red
-### White
-### Sparkles
+* Red
+* White
+* Sparkles
 
 ## Cider and beer
 
 ## Mocktails
+
+* Ice tea
+* Punch
 
 ## Bar
 
