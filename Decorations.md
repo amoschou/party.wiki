@@ -1,4 +1,4 @@
-# Decoration
+# Decorations
 
 ## Lights
 
