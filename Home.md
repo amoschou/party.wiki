@@ -10,6 +10,6 @@
 * [Seating](Seating)
 * [Tables](Tables)
 
-## Decoration
+## Decorations
 
-* [Decoration](Decoration)
+* [Decorations](Decorations)
