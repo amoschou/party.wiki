@@ -4,13 +4,14 @@ This list is not indicative or exhaustive, it is a starting point. It includes a
 
 ## Glasses
 
-From https://www.modernpartyhireadelaide.com.au/hire-products/tableware/glassware/
-
 | Glass type           | Size   | Unit price |
 |----------------------|--------|------------|
 | Dulcinea flute flass | 170 mL | $0.55      |
 | Dulcinea wine glass  | 330 mL | $0.55      |
 | Tumbler              | 290 mL | $0.50      |
+
+References:
+* https://www.modernpartyhireadelaide.com.au/hire-products/tableware/glassware/
 
 ## Crockery and cutlery
 
