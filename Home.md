@@ -4,11 +4,13 @@
 
 * [Food](Food)
 * [Drinks](Drinks)
+* [Tableware](Tableware)
 
 ## Furniture
 
-* [Seating](Seating)
-* [Tables](Tables)
+* [Seating and tables](Seating-and-tables)
+* [Flooring](Flooring)
+* [Fencing](Fencing)
 
 ## Decorations
 
