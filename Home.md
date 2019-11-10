@@ -15,3 +15,7 @@
 ## Decorations
 
 * [Decorations](Decorations)
+
+## Venue
+
+* [Facilities](Facilities)
