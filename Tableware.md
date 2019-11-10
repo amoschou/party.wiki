@@ -17,10 +17,10 @@ From https://www.modernpartyhireadelaide.com.au/hire-products/tableware/glasswar
 
 ## Crockery and cutlery
 
-| Item          | Size   | Number in packet | Unit price  |
-|---------------|--------|------------------|-------------|
-| Square plates | 150 mm | 100              | $36         |
-| Cutlery set (fork, knife, spoon, napkin) | | 50 | $15.40 + GST |
+| Item                                     | Number in packet | Unit price   |
+|------------------------------------------|------------------|--------------|
+| Square plates (150 mm)                   | 100              | $36 + GST    |
+| Cutlery set (fork, knife, spoon, napkin) | 50               | $15.40 + GST |
 
 References:
 * https://www.greenpack.com.au/palm-leaf-bio-plates/premium-150mm-6-small-square-palm-leaf-plate,-box-of-100pcs-detail
