@@ -1,9 +1,6 @@
 # Tableware
 
-Remember, this list is not indicative or exhaustive, it is a starting point. It includes a mixture of items for hire and disposable. 
-
-* https://www.greenpack.com.au/palm-leaf-bio-plates
-* https://www.greenpack.com.au/cutlery
+This list is not indicative or exhaustive, it is a starting point. It includes a mixture of items for hire and disposable.
 
 ## Glasses
 
