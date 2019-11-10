@@ -4,6 +4,7 @@ This list is not indicative or exhaustive, it is a starting point. It includes a
 
 ## Glasses
 
+Glasses to hire:
 | Glass type           | Size   | Unit price |
 |----------------------|--------|------------|
 | Dulcinea flute glass | 170 mL | $0.55      |
@@ -15,6 +16,7 @@ References:
 
 ## Crockery and cutlery
 
+Disposable items to buy:
 | Item                                     | Number in packet | Unit price   |
 |------------------------------------------|------------------|--------------|
 | Square plates (150 mm)                   | 100              | $36 + GST    |
