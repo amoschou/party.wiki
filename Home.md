@@ -1,5 +1,7 @@
 # Ideas for the party
 
+Remember, this information is public, so no private information (addresses, dates, etc.) to appear here please.
+
 ## Catering
 
 * [Food](Food)
