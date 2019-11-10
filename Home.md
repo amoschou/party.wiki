@@ -14,10 +14,7 @@ Remember, this information is public, so no private information (addresses, date
 * [Flooring](Flooring)
 * [Fencing](Fencing)
 
-## Decorations
-
-* [Decorations](Decorations)
-
 ## Venue
 
+* [Decorations](Decorations)
 * [Facilities](Facilities)
