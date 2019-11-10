@@ -6,7 +6,7 @@ This list is not indicative or exhaustive, it is a starting point. It includes a
 
 | Glass type           | Size   | Unit price |
 |----------------------|--------|------------|
-| Dulcinea flute flass | 170 mL | $0.55      |
+| Dulcinea flute glass | 170 mL | $0.55      |
 | Dulcinea wine glass  | 330 mL | $0.55      |
 | Tumbler              | 290 mL | $0.50      |
 
