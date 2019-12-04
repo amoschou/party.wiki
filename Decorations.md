@@ -2,6 +2,9 @@
 
 ## Lights
 
+* Fairy light curtain
+* Lanterns
+
 ## Botanicals
 
 * Flowers
