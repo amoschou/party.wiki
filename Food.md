@@ -2,6 +2,8 @@
 
 ## Pasadena Foodland
 
+Order from [Pasadena Foodland](https://www.adelaidesfinest.com.au/pasadena/mrnickskitchen?menu=entertaining)
+
 | Platter | Serves | Qty | Unit price | Price |
 |---|---|---|---|---|
 | BBQ chicken platter | 8–10 | 2 | $40 | $80 |
