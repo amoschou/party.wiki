@@ -2,14 +2,15 @@
 
 ## Pasadena Foodland
 
-| Platter | Serves | Qty | Price |
+| Platter | Serves | Qty | Unit price | Price |
 |---|---|---|---|
-| BBQ chicken platter | 8–10 | 2 | $40 | 
-| Antipasto | 10–12 | 3 | $60 |
-| AFS brioche sliders platter | 15 | 3 | $40 |
-| Sushi B | 6–8 | 1 | $60 |
-| AFS basic cheese platter | 8–10 | 2 | $50 |
-| AFS gourmet cheese platter | 8–10 | 2 | $60 |
+| BBQ chicken platter | 8–10 | 2 | $40 | $80 |
+| Antipasto | 10–12 | 3 | $60 | $180 |
+| AFS brioche sliders platter | 15 | 3 | $40 | $120 |
+| Sushi B | 6–8 | 1 | $60 | $60 |
+| AFS basic cheese platter | 8–10 | 2 | $50 | $100 |
+| AFS gourmet cheese platter | 8–10 | 2 | $60 | $120 |
+| | | | |
 
 ## Food for us to work out
 
