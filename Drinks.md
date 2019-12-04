@@ -22,3 +22,4 @@
 ## Bar
 
 * Potplants of herbs at the bar, pick off pieces as drinks are served.
+* Ice tubs
