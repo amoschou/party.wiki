@@ -5,11 +5,11 @@
 | Platter | Serves | Qty | Price |
 |---|---|---|---|
 | BBQ chicken platter | 8–10 | 2 | $40 | 
-| Antipasto | | 3 | |
-| Brioche sliders | | 3 |
-| Sushi B | | 1 | |
-| Basic cheese | | 2 | |
-| Gourmet cheese | | 2 | |
+| Antipasto | 10–12 | 3 | $60 |
+| AFS brioche sliders platter | 15 | 3 | $40 |
+| Sushi B | 6–8 | 1 | $60 |
+| AFS basic cheese platter | 8–10 | 2 | $50 |
+| AFS gourmet cheese platter | 8–10 | 2 | $60 |
 
 ## Food for us to work out
 
