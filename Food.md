@@ -10,7 +10,7 @@
 | Sushi B | 6–8 | 1 | $60 | $60 |
 | AFS basic cheese platter | 8–10 | 2 | $50 | $100 |
 | AFS gourmet cheese platter | 8–10 | 2 | $60 | $120 |
-| | | | |
+| | | | $660 |
 
 ## Food for us to work out
 
