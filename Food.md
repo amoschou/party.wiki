@@ -3,7 +3,7 @@
 ## Pasadena Foodland
 
 | Platter | Serves | Qty | Unit price | Price |
-|---|---|---|---|
+|---|---|---|---|---|
 | BBQ chicken platter | 8–10 | 2 | $40 | $80 |
 | Antipasto | 10–12 | 3 | $60 | $180 |
 | AFS brioche sliders platter | 15 | 3 | $40 | $120 |
